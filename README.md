@@ -4,7 +4,7 @@ Flutter ile geliştirilmiş basit bir mobil katalog uygulaması. Ürünler JSON 
 
 ## Kullanılan Flutter sürümü
 
-
+Flutter 3.50.1 (stable)
 
 ## Çalıştırma adımları
 
